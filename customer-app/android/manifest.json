@@ -1,7 +1,7 @@
 {
   "platform": "android",
   "build_mode": "both",
-  "generated_at": "2026-12-15T09:04:45.302Z",
+  "generated_at": "2026-12-15T09:33:29.393Z",
   "updates": [
     {
       "remote_id": "app_bundle",
@@ -11,50 +11,8 @@
       "hermes_bytecode_version": 99,
       "build_mode": "both",
       "file_name": "app_bundle.1.15.zip",
-      "file_size": 1894115,
-      "checksum_sha256": "840697f31c170e5f6d19400363b81cd66eb41648953ca142ebb5f2e79a629ae7",
-      "patch": {
-        "from_version": "1.14",
-        "file_name": "app_bundle.1.14_to_1.15.patch.zip",
-        "file_size": 1067413,
-        "checksum_sha256": "16a529511d30b2b602c8d44fa89c6348984f2fc47ebfa38f2e52e96da13430ef",
-        "base_bundle_sha256": "88d8c5e3ed992eafc661358cba7f021a757c4bac598590d0b9fa16f0548aedc8",
-        "target_bundle_sha256": "30ad23694bde2b30cbb99cf077e619865023445c1d51e6318a122b035fb87968"
-      },
-      "patches": [
-        {
-          "from_version": "1.14",
-          "file_name": "app_bundle.1.14_to_1.15.patch.zip",
-          "file_size": 1067413,
-          "checksum_sha256": "16a529511d30b2b602c8d44fa89c6348984f2fc47ebfa38f2e52e96da13430ef",
-          "base_bundle_sha256": "88d8c5e3ed992eafc661358cba7f021a757c4bac598590d0b9fa16f0548aedc8",
-          "target_bundle_sha256": "30ad23694bde2b30cbb99cf077e619865023445c1d51e6318a122b035fb87968"
-        },
-        {
-          "from_version": "1.12",
-          "file_name": "app_bundle.1.12_to_1.15.patch.zip",
-          "file_size": 1091484,
-          "checksum_sha256": "44583bfb81faacbc0877bb3d968a1e856dcc79d4d3309f7a78aae171890590eb",
-          "base_bundle_sha256": "14d86341f6eb73cf31fcb16557e78bc28f523439d11321b51d58c2a3d8cdb373",
-          "target_bundle_sha256": "30ad23694bde2b30cbb99cf077e619865023445c1d51e6318a122b035fb87968"
-        },
-        {
-          "from_version": "1.11",
-          "file_name": "app_bundle.1.11_to_1.15.patch.zip",
-          "file_size": 1091886,
-          "checksum_sha256": "3da7c66da6c0ed2fc3a63074c6c7fb342d1c51b758fd8f11b4b165dbe41360a2",
-          "base_bundle_sha256": "c825a1287a35873c19a8e196a0acc63ec1c50b4fa8e1263e83d4b0ffb8304f28",
-          "target_bundle_sha256": "30ad23694bde2b30cbb99cf077e619865023445c1d51e6318a122b035fb87968"
-        },
-        {
-          "from_version": "1.10",
-          "file_name": "app_bundle.1.10_to_1.15.patch.zip",
-          "file_size": 1103453,
-          "checksum_sha256": "648045cde9c5734aae117235c74e028b4468de2057d4ecbc50b6e701be3f5b00",
-          "base_bundle_sha256": "7b26ba081eff7b033e55f26f28f188a37692c09c97357a90e7d0d3214d427862",
-          "target_bundle_sha256": "30ad23694bde2b30cbb99cf077e619865023445c1d51e6318a122b035fb87968"
-        }
-      ]
+      "file_size": 1893259,
+      "checksum_sha256": "844dd847d6bdd673c3adf776961cca4978056f528c3b7d885311714ec126d89f"
     }
   ]
 }
