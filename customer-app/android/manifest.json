@@ -1,7 +1,7 @@
 {
   "platform": "android",
   "build_mode": "both",
-  "generated_at": "2026-12-15T22:31:49.371Z",
+  "generated_at": "2026-12-15T22:40:54.037Z",
   "updates": [
     {
       "remote_id": "app_bundle",
@@ -11,13 +11,13 @@
       "hermes_bytecode_version": 99,
       "build_mode": "both",
       "file_name": "app_bundle.1.17.zip",
-      "file_size": 1610365,
-      "checksum_sha256": "fe55ab5c013a14fbe7b3871de4024ba15bb2dbaa5abca539a85c143f5e939d15",
+      "file_size": 1610366,
+      "checksum_sha256": "dc714618be14d3e69c43f9f49c645b80fddd666d4eb3262e2fdd9c3613bc4be2",
       "patch": {
         "from_version": "1.16",
         "file_name": "app_bundle.1.16_to_1.17.patch.zip",
-        "file_size": 46283,
-        "checksum_sha256": "8e5608143c0b2f87ec32220ae4a9639b40da880358a5d1aa9107a92fc884fc88",
+        "file_size": 46284,
+        "checksum_sha256": "e0c2a5f1595b253df4941c13346ef60bf8d1901828a614ed0a3edbd980491ace",
         "base_bundle_sha256": "533d633ef4a59d5f49562945f6467b646bc4b8360653355cf6b2d4c4a1b0ea57",
         "target_bundle_sha256": "72a09e04fdf8cf57fd7cb2932c07f762db17394c52aaa64619245c2af8b2983b"
       },
@@ -25,16 +25,16 @@
         {
           "from_version": "1.16",
           "file_name": "app_bundle.1.16_to_1.17.patch.zip",
-          "file_size": 46283,
-          "checksum_sha256": "8e5608143c0b2f87ec32220ae4a9639b40da880358a5d1aa9107a92fc884fc88",
+          "file_size": 46284,
+          "checksum_sha256": "e0c2a5f1595b253df4941c13346ef60bf8d1901828a614ed0a3edbd980491ace",
           "base_bundle_sha256": "533d633ef4a59d5f49562945f6467b646bc4b8360653355cf6b2d4c4a1b0ea57",
           "target_bundle_sha256": "72a09e04fdf8cf57fd7cb2932c07f762db17394c52aaa64619245c2af8b2983b"
         },
         {
           "from_version": "1.15",
           "file_name": "app_bundle.1.15_to_1.17.patch.zip",
-          "file_size": 815686,
-          "checksum_sha256": "209a16e96a11b3e705695866fb753e6f693c5f71948beedc886e2168b31a9c62",
+          "file_size": 815687,
+          "checksum_sha256": "143a62fe885da8508c0aa2b485aefff2ea3cd4dba79e889bd63ec5d01c48141a",
           "base_bundle_sha256": "7378db1391a45c4f226ff5e294bfe7c44aeb8592eb79031e4cf9267281c41b04",
           "target_bundle_sha256": "72a09e04fdf8cf57fd7cb2932c07f762db17394c52aaa64619245c2af8b2983b"
         }
