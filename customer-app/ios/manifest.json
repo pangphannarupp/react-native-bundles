@@ -1,18 +1,36 @@
 {
   "platform": "ios",
   "build_mode": "both",
-  "generated_at": "2026-12-15T09:34:59.545Z",
+  "generated_at": "2026-12-15T22:19:24.434Z",
   "updates": [
     {
       "remote_id": "app_bundle",
-      "target_version": "1.15",
+      "target_version": "1.16",
       "bundler": "metro",
       "bundle_format": "hbc",
       "hermes_bytecode_version": 99,
       "build_mode": "both",
-      "file_name": "app_bundle.1.15.zip",
-      "file_size": 1892614,
-      "checksum_sha256": "4d41e12a2f231cf7e5870711e1b353a063a79d7e8c675f70302b9c2f9c570eb5"
+      "file_name": "app_bundle.1.16.zip",
+      "file_size": 1609373,
+      "checksum_sha256": "930727d3480b8a063cbe6528e88054e9fd4b9bc686abfe6c2db82a497ae083ee",
+      "patch": {
+        "from_version": "1.15",
+        "file_name": "app_bundle.1.15_to_1.16.patch.zip",
+        "file_size": 821644,
+        "checksum_sha256": "986267ca9dcf34bcb2ee4990dd133fbf64e2a8a59694dc84a2ca34a4dc73b1ca",
+        "base_bundle_sha256": "92eb674f74ae1fe8664cf42e845d1be5a640a75038ee288f1a16e870aa78c4b1",
+        "target_bundle_sha256": "ba96749643ca332cbc427d297f1b3f1bf5bccc93e1f5f8d4c87b004449e5fbe4"
+      },
+      "patches": [
+        {
+          "from_version": "1.15",
+          "file_name": "app_bundle.1.15_to_1.16.patch.zip",
+          "file_size": 821644,
+          "checksum_sha256": "986267ca9dcf34bcb2ee4990dd133fbf64e2a8a59694dc84a2ca34a4dc73b1ca",
+          "base_bundle_sha256": "92eb674f74ae1fe8664cf42e845d1be5a640a75038ee288f1a16e870aa78c4b1",
+          "target_bundle_sha256": "ba96749643ca332cbc427d297f1b3f1bf5bccc93e1f5f8d4c87b004449e5fbe4"
+        }
+      ]
     }
   ]
 }

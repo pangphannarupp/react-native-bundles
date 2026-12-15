@@ -1,18 +1,36 @@
 {
   "platform": "android",
   "build_mode": "both",
-  "generated_at": "2026-12-15T09:33:29.393Z",
+  "generated_at": "2026-12-15T22:18:26.498Z",
   "updates": [
     {
       "remote_id": "app_bundle",
-      "target_version": "1.15",
+      "target_version": "1.16",
       "bundler": "metro",
       "bundle_format": "hbc",
       "hermes_bytecode_version": 99,
       "build_mode": "both",
-      "file_name": "app_bundle.1.15.zip",
-      "file_size": 1893259,
-      "checksum_sha256": "844dd847d6bdd673c3adf776961cca4978056f528c3b7d885311714ec126d89f"
+      "file_name": "app_bundle.1.16.zip",
+      "file_size": 1610397,
+      "checksum_sha256": "ec81a3bae6b743936d9f1f47be4dd0c7b3a3b131ec83a3d3a9fc36af07a6e9e6",
+      "patch": {
+        "from_version": "1.15",
+        "file_name": "app_bundle.1.15_to_1.16.patch.zip",
+        "file_size": 814622,
+        "checksum_sha256": "938589ce306dae23b3d9f0c565f04f8eece38729fc6661753130cc724895fbca",
+        "base_bundle_sha256": "7378db1391a45c4f226ff5e294bfe7c44aeb8592eb79031e4cf9267281c41b04",
+        "target_bundle_sha256": "533d633ef4a59d5f49562945f6467b646bc4b8360653355cf6b2d4c4a1b0ea57"
+      },
+      "patches": [
+        {
+          "from_version": "1.15",
+          "file_name": "app_bundle.1.15_to_1.16.patch.zip",
+          "file_size": 814622,
+          "checksum_sha256": "938589ce306dae23b3d9f0c565f04f8eece38729fc6661753130cc724895fbca",
+          "base_bundle_sha256": "7378db1391a45c4f226ff5e294bfe7c44aeb8592eb79031e4cf9267281c41b04",
+          "target_bundle_sha256": "533d633ef4a59d5f49562945f6467b646bc4b8360653355cf6b2d4c4a1b0ea57"
+        }
+      ]
     }
   ]
 }
